@@ -34,16 +34,22 @@ In python 3.x range() function does  what xrange does in python 2.x
  Airthmetic Operations like Addition,Multiplication,Division and Subraction.
 ## SoureCode:
 [SourceCode Link](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/SourceCode/AirthmeticOperations.py)
+
+![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/AirthmeticCode.png)
 ## Verification:
 ![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/AirthmeticOperations.png)
 
 >3. Python Program to reverse Integer.
 ## SourceCode:
 [SourceCode Link](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/SourceCode/reverse.py)
+
+![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/ReverseCode.png)
 ## Verification:
 ![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/ReverseInteger.png)
 >4. Python program to do word count from a given string.
 ## SourceCode:
 [SourceCode Link](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/SourceCode/wordsCount.py)
+
+![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/WordsCountCode.png)
 ## Verification:
 ![](https://github.com/Nagu34/CSEE5590_Python_DL/blob/master/ICP1/Documentation/WordsCount.png)
