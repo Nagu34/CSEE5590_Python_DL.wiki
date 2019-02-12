@@ -62,7 +62,7 @@ Output: wke,3
 
 **Solution-4:**
 
-Code Snippet:
+**Code Snippet:**
 ![python_4_1](https://user-images.githubusercontent.com/15259752/52606718-32b13a80-2e39-11e9-9794-f733795d837b.png)
 
 Input and Output
@@ -91,7 +91,7 @@ Output:Save the table in this link into a file
 
 **Solution-6:**
 we extract list of cities and states in the file as output.
-Code Snippet:
+**Code Snippet:**
 ![python_6_1](https://user-images.githubusercontent.com/15259752/52606731-3f359300-2e39-11e9-9c39-d2ede7a15d82.png)
 Input and Output
 ![python_6_output](https://user-images.githubusercontent.com/15259752/52606737-43fa4700-2e39-11e9-8bbc-4a9fd534faa4.png)
