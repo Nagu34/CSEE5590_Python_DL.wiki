@@ -37,6 +37,7 @@ Create a dictionary with keys as names and values as list of (subjects, marks) i
 {John : [(‘Physics’, 80), (‘Science’, 95)]Daniel : [ (’History’, 75), (‘Science’, 90)]Mark : [ (‘Maths’, 100), (‘Social’, 95)]}
 
 **Solution-2:**
+Firstly, we sort the tuple, and convert to dictionary and maintaining the order.
 Code Snippet:
 ![python_2_1](https://user-images.githubusercontent.com/15259752/52606670-0e555e00-2e39-11e9-8d87-56459c5d18cf.png)
 Input and Output:
@@ -48,6 +49,7 @@ Consider the following scenario. You have a list of students who are attending c
 2)Also find the list of students who are not common in both the classes. Print the both lists. Consider accepting the input from the console for list of students that belong to class “Python” and class “Web Application”.
 
 **Solution-3:**
+In this, we take the input from the console which includes the list of python class students and web programming class students.
 Code Snippet:
 ![program_3_1](https://user-images.githubusercontent.com/15259752/52606683-1c0ae380-2e39-11e9-9a74-1b7ac3d4e32b.png)
 ![program_3_2](https://user-images.githubusercontent.com/15259752/52606696-20cf9780-2e39-11e9-8e15-c55f10a40bf8.png)
@@ -59,6 +61,7 @@ Input: "pwwkew"
 Output: wke,3
 
 **Solution-4:**
+
 Code Snippet:
 ![python_4_1](https://user-images.githubusercontent.com/15259752/52606718-32b13a80-2e39-11e9-9794-f733795d837b.png)
 
@@ -72,7 +75,14 @@ Input and Output
 
 **Solution-5:**
 Airline Booking Reservation System:
+We made five classes and all conditions are applied according to the question.
 Code Snippet:
+![program_5_1](https://user-images.githubusercontent.com/15259752/52610297-339c9900-2e46-11e9-8dda-a58dd2a755c4.png)
+![program_5_2](https://user-images.githubusercontent.com/15259752/52610300-36978980-2e46-11e9-8f72-fe63d86cee10.png)
+![program_5_3](https://user-images.githubusercontent.com/15259752/52610302-38614d00-2e46-11e9-8d16-f976993afa31.png)
+Input and Output:
+![program_5_output](https://user-images.githubusercontent.com/15259752/52610306-3a2b1080-2e46-11e9-9fdd-caee1f93381d.png)
+
 
 
 **Question-6:**
@@ -80,6 +90,7 @@ Program a code which download a webpage contains a table using Request library, 
 Output:Save the table in this link into a file
 
 **Solution-6:**
+we extract list of cities and states in the file as output.
 Code Snippet:
 ![python_6_1](https://user-images.githubusercontent.com/15259752/52606731-3f359300-2e39-11e9-9c39-d2ede7a15d82.png)
 Input and Output
