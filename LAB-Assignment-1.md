@@ -24,6 +24,7 @@ Deposit 50
 Then the output should be Total amount -$500
 
 **Solution-1**
+
 **Code Snippet:- **
 ![python_1](https://user-images.githubusercontent.com/15259752/52606613-df3eec80-2e38-11e9-8dd7-f32eb9e3411c.png)
 Input and Output:-
