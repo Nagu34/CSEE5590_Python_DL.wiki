@@ -13,7 +13,7 @@ The main Objective is to understand and learn the following concepts of Python P
 2) lists,classes,objects,inheritance
 3) Beautiful Soup
 
-**### Workflow:**
+### ** Workflow:**
 **Question-1:**
 Write a program that computes the net amount of a bank account based a transaction log from console input. The transaction log format is shown as following:
 Suppose the following input is supplied to the program:
@@ -84,7 +84,7 @@ Code Snippet:
 Input and Output
 ![python_6_output](https://user-images.githubusercontent.com/15259752/52606737-43fa4700-2e39-11e9-8bbc-4a9fd534faa4.png)
 
-### # **Conclusion:**
+### **Conclusion:**
 We tried to make our code as dynamic as efficient as possible.
 
 
