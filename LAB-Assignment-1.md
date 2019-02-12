@@ -1,9 +1,9 @@
-# **Lab Id-1**
-# **Members Name:**
-# 1) Nagababu Chilukuri, Class Id-26
-# 2) Nikita Goyal, Class Id-7
-# 3) Ronnie Dean Antwiler II, Class Id-1
-#  
+## **Lab Id-1**
+## **Members Name:**
+## 1) Nagababu Chilukuri, Class Id-26
+## 2) Nikita Goyal, Class Id-7
+## 3) Ronnie Dean Antwiler II, Class Id-1
+##  
 ### **Introduction:**
 A lab Assignment was completed by using the concepts and logics taught in the class like Classes,sets,tuples,dictionary and many more.
 
@@ -24,7 +24,7 @@ Deposit 50
 Then the output should be Total amount -$500
 
 **Solution-1**
-Code Snippet:- 
+**Code Snippet:- **
 ![python_1](https://user-images.githubusercontent.com/15259752/52606613-df3eec80-2e38-11e9-8dd7-f32eb9e3411c.png)
 Input and Output:-
 ![python_1_output](https://user-images.githubusercontent.com/15259752/52606641-f4b41680-2e38-11e9-80a0-94617433113a.png)
