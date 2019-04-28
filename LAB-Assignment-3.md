@@ -49,3 +49,4 @@ b. Plot the loss and then change the below parameter and report your view how th
       d.activation function
 **Solution 1:**
 
+
