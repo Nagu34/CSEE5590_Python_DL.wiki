@@ -173,8 +173,6 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data.
 ![Captureq4 1](https://user-images.githubusercontent.com/47010164/56874277-8b3ab180-69fe-11e9-8803-aab6be47d4da.PNG)
 ![Captureq4 2](https://user-images.githubusercontent.com/47010164/56874279-8c6bde80-69fe-11e9-9324-41f25e63b352.PNG)
 ![Captureq4 3](https://user-images.githubusercontent.com/47010164/56874281-8d9d0b80-69fe-11e9-8a47-b211c0266a71.PNG)
-![Captureq4 4](https://user-images.githubusercontent.com/47010164/56874283-8f66cf00-69fe-11e9-9c1d-bf2291f742e2.PNG)
-![Captureq4 5](https://user-images.githubusercontent.com/47010164/56874285-91309280-69fe-11e9-8971-cdea159558f1.PNG)
 ![Captureq4 6](https://user-images.githubusercontent.com/47010164/56874288-9392ec80-69fe-11e9-9aba-2ef63d53086c.PNG)
 ![Captureq4 7](https://user-images.githubusercontent.com/47010164/56874290-955cb000-69fe-11e9-8bb1-be165eab22f1.PNG)
 ![Captureq4 8](https://user-images.githubusercontent.com/47010164/56874291-968ddd00-69fe-11e9-91bc-f19297676c0c.PNG)
