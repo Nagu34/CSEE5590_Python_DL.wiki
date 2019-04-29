@@ -15,8 +15,20 @@ LAB ID-1
  > ### Introduction
 
 ***
+### **Deep Learning**
+Deep learning is a subset of machine learning in artificial intelligence that imitates the workings of the human brain in 
+processing data and creating patterns for use in decision making. Deep learning can be applied on various applications include:
+1. Natural Language Processing
+1. Speech Processing
+1. Computer Vision
+ ### **Examples**
+* Colorization of Black and White Photographs
+* Instant Visual Translation
+* Object Detection within Photographs
+* Automatic Handwriting Generation
+* mage Caption Generation
 
-This lab Assignment includes Linear Regression,Logistic Regression using keras and also text and image classification using CNN and LSTM neural networks. We have used Tensorboard to view the graphs of loss and accuracy. 
+This lab Assignment includes Feed Forward  and Convolutional Neural Networks to implement Linear Regression,Logistic Regression using keras and also text and image classification using CNN and LSTM neural networks. We have used Tensorboard to view the graphs of loss and accuracy. 
 
 The Datasets we have used:
 
@@ -48,7 +60,7 @@ b. Plot the loss and then change the below parameter and report your view how th
       c.optimizer
       d.activation function
 **Solution 1:**
-> Loading the Tensorboard Extension
+> **Loading the Tensorboard Extension**
 ***
 
 
@@ -58,21 +70,21 @@ b. Plot the loss and then change the below parameter and report your view how th
 
 ![captureq3 2](https://user-images.githubusercontent.com/47010164/56871731-4ce5c800-69e7-11e9-9e6a-4c5697ad118a.PNG)
 ![Captureq3 3](https://user-images.githubusercontent.com/47010164/56871734-4f482200-69e7-11e9-80e1-93f67448fddf.PNG)
-> Split the Dataset into train and test set
+> **Split the Dataset into train and test set**
 ***
 
 ![Captureq3 4](https://user-images.githubusercontent.com/47010164/56871742-5b33e400-69e7-11e9-9cf2-1fbcddfbc92c.PNG)
 ![Captureq3 5](https://user-images.githubusercontent.com/47010164/56871744-5d963e00-69e7-11e9-9407-16eef35c11b4.PNG)
 ![Captureq3 6](https://user-images.githubusercontent.com/47010164/56871745-60912e80-69e7-11e9-8910-80351757ce6f.PNG)
 ![Captureq3 7](https://user-images.githubusercontent.com/47010164/56871746-625af200-69e7-11e9-93c8-745d03ba0045.PNG)
-> Build the model
+> **Build the model**
 ***
 
 ![Capture3 8](https://user-images.githubusercontent.com/47010164/56871750-69820000-69e7-11e9-8cbb-52a15098ce44.PNG)
-![q3 1](https://user-images.githubusercontent.com/47010164/56874938-0dc57000-6a03-11e9-8d93-3aadda0be15a.PNG)
-![q3 2](https://user-images.githubusercontent.com/47010164/56874940-0e5e0680-6a03-11e9-9f35-b194ac5bbd59.PNG)
+![lab3_1](https://user-images.githubusercontent.com/15259752/56907166-4f890180-6a69-11e9-9462-f9ca7305ba22.PNG)
+![lab3_12](https://user-images.githubusercontent.com/15259752/56907181-544db580-6a69-11e9-8c44-f12b56bd0202.PNG)
 
-> Plotting the Data
+> **Plotting the Data**
 ***
 
 ![Captureq3 16](https://user-images.githubusercontent.com/47010164/56872023-ffb72580-69e9-11e9-8d0b-9704ed1ffda1.PNG)
@@ -88,6 +100,9 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Captureq3 26](https://user-images.githubusercontent.com/47010164/56872075-b6b3a100-69ea-11e9-9e38-ba9dc1856918.PNG)
 ![Captureq3 27](https://user-images.githubusercontent.com/47010164/56872085-ba472800-69ea-11e9-9ab2-58536ca3e8e7.PNG)
 ![Captureq3 28](https://user-images.githubusercontent.com/47010164/56872092-c337f980-69ea-11e9-9522-b4ed01ec0421.PNG)
+> **Results**
+
+Changes in accuracy and loss when there is slight change in tuning parameters. The Learning rate changes gives how the gradient decreases or increases and different optimizers differs slight change in accuracies and loses. In all activation functions ReLu activation works better for better performances. 
 
 **Question-2**
 Implement *Logistic Regression on following dataset
