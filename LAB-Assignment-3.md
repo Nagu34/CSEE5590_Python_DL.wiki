@@ -164,4 +164,34 @@ Solution-3:
 ![Captureq1 13](https://user-images.githubusercontent.com/47010164/56873578-d782f300-69f8-11e9-838a-8c3a52426a37.PNG)
 ![Captureq1 14](https://user-images.githubusercontent.com/47010164/56873579-d9e54d00-69f8-11e9-9db5-fb5aa5fc6b14.PNG)
 
+**Question-4:**
+Implement the text classification with CNN model on the following movie reviews dataset 
+  
+https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data.
+
+**Solution 4:**
+
+![Captureq4 1](https://user-images.githubusercontent.com/47010164/56874277-8b3ab180-69fe-11e9-8803-aab6be47d4da.PNG)
+![Captureq4 2](https://user-images.githubusercontent.com/47010164/56874279-8c6bde80-69fe-11e9-9324-41f25e63b352.PNG)
+![Captureq4 3](https://user-images.githubusercontent.com/47010164/56874281-8d9d0b80-69fe-11e9-8a47-b211c0266a71.PNG)
+![Captureq4 4](https://user-images.githubusercontent.com/47010164/56874283-8f66cf00-69fe-11e9-9c1d-bf2291f742e2.PNG)
+![Captureq4 5](https://user-images.githubusercontent.com/47010164/56874285-91309280-69fe-11e9-8971-cdea159558f1.PNG)
+![Captureq4 6](https://user-images.githubusercontent.com/47010164/56874288-9392ec80-69fe-11e9-9aba-2ef63d53086c.PNG)
+![Captureq4 7](https://user-images.githubusercontent.com/47010164/56874290-955cb000-69fe-11e9-8bb1-be165eab22f1.PNG)
+![Captureq4 8](https://user-images.githubusercontent.com/47010164/56874291-968ddd00-69fe-11e9-91bc-f19297676c0c.PNG)
+![Captureq4 9](https://user-images.githubusercontent.com/47010164/56874293-9857a080-69fe-11e9-9799-6d6631c7792e.PNG)
+![Captureq4 10](https://user-images.githubusercontent.com/47010164/56874294-9988cd80-69fe-11e9-87c1-4c8090a41c92.PNG)
+![Captureq4 11](https://user-images.githubusercontent.com/47010164/56874297-9beb2780-69fe-11e9-9ebc-bfb7b595e768.PNG)
+![Captureq4 12](https://user-images.githubusercontent.com/47010164/56874299-9e4d8180-69fe-11e9-8d9d-252b9c790fad.PNG)
+
+**Question 5:**
+
+Implement the text classification with LSTM model on the following movie reviews dataset
+
+https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
+
+**Solution 5:**
+
+
+6. Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based onyour results. Tune the hyperparameters to attain good accuracy and show the results.
 
