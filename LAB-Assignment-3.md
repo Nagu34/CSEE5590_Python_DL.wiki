@@ -147,11 +147,18 @@ https://www.kaggle.com/slothkong/10-monkey-species
 
 https://www.kaggle.com/prasunroy/natural-images
 
-Solution-3:
+**Solution-3:**
+
+> Import the required libraries
+
+***
 
 ![Captureq1 1](https://user-images.githubusercontent.com/47010164/56873367-8f170580-69f7-11e9-9e71-cc8e3988a9b9.PNG)
 ![Captureq1 2](https://user-images.githubusercontent.com/47010164/56873371-90483280-69f7-11e9-9d09-da55a9e24ac3.PNG)
 ![Captureq1 3](https://user-images.githubusercontent.com/47010164/56873372-92aa8c80-69f7-11e9-9585-d601523e08ff.PNG)
+> Mapping the labels to Integers
+***
+
 ![Captureq1 4](https://user-images.githubusercontent.com/47010164/56873373-950ce680-69f7-11e9-8539-33cd4391d57a.PNG)
 ![Captureq1 5](https://user-images.githubusercontent.com/47010164/56873376-96d6aa00-69f7-11e9-87b0-8b40e3497281.PNG)
 ![Captureq1 6](https://user-images.githubusercontent.com/47010164/56873380-99d19a80-69f7-11e9-9db3-7998b4d87838.PNG)
