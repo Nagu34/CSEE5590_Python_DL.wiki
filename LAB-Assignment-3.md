@@ -147,6 +147,10 @@ c. Change three hyperparameter and report how the accuracy changes
 ![Captureq2 12](https://user-images.githubusercontent.com/47010164/56872648-22007180-69f1-11e9-8080-e0b17ebce9fe.PNG)
 ![Captureq2 13](https://user-images.githubusercontent.com/47010164/56872649-2593f880-69f1-11e9-84bf-93bb7533296e.PNG)
 
+> **Results**
+
+There is large difference in accuracy and also performance of a model when we normalize the given data, Tuning the hyper parameters provides better results, i.e ReLu activation function works better in all cases and sgd optimizer gave better results than other optimizers in this model.
+ 
 **Question-3**
 Implement the image classification with CNN model on anyone of the following datasets 
 
