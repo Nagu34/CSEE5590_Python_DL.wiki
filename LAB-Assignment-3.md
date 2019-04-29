@@ -216,6 +216,7 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 ![q5 6](https://user-images.githubusercontent.com/47010164/56874848-487ad880-6a02-11e9-836d-e0274c02a5c5.PNG)
 ![q5 7](https://user-images.githubusercontent.com/47010164/56874849-49ac0580-6a02-11e9-9ab5-0ada874de8b8.PNG)
 ![q5 8](https://user-images.githubusercontent.com/47010164/56874850-4b75c900-6a02-11e9-995c-3adf1e23f2ce.PNG)
+![lstm](https://user-images.githubusercontent.com/15259752/56912302-9fb99100-6a74-11e9-8266-96a529d1d1e1.PNG)
 ![q5 9](https://user-images.githubusercontent.com/47010164/56874852-4fa1e680-6a02-11e9-9508-887e139fc46d.PNG)
 
 **Question 6:**
