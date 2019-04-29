@@ -67,6 +67,8 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Captureq3 7](https://user-images.githubusercontent.com/47010164/56871746-625af200-69e7-11e9-93c8-745d03ba0045.PNG)
 > Build the model
 ***
+![q3 1](https://user-images.githubusercontent.com/47010164/56874938-0dc57000-6a03-11e9-8d93-3aadda0be15a.PNG)
+![q3 2](https://user-images.githubusercontent.com/47010164/56874940-0e5e0680-6a03-11e9-9f35-b194ac5bbd59.PNG)
 
 ![Capture3 8](https://user-images.githubusercontent.com/47010164/56871750-69820000-69e7-11e9-8cbb-52a15098ce44.PNG)
 > Running 1000 echos
