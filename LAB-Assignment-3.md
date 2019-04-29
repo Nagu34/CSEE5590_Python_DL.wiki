@@ -222,3 +222,4 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyperparameters to attain good accuracy and show the results.
 
+Based on above plots LSTM has acheived good validation accuracy with high consistency, also CNN have achieved better accuracy but it is not consistent throughout the dataset. CNN outperformed in terms of training time, however LSTM can perform better if we have large dataset. Tuning the hyper parameters in both CNN and LSTM models Relu activation function works better in all cases and adam optimizer gives promising results than other optimizers. Change in learning rate also gives the better performances.
