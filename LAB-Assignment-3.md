@@ -163,8 +163,6 @@ https://www.kaggle.com/prasunroy/natural-images
 ![Captureq1 5](https://user-images.githubusercontent.com/47010164/56873376-96d6aa00-69f7-11e9-87b0-8b40e3497281.PNG)
 ![Captureq1 6](https://user-images.githubusercontent.com/47010164/56873380-99d19a80-69f7-11e9-9db3-7998b4d87838.PNG)
 ![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873847-f1bdd080-69fa-11e9-9dac-fb3977018b9c.PNG)
-
-![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873387-9fc77b80-69f7-11e9-9352-35fcf860daca.PNG)
 ![Captureq1 8](https://user-images.githubusercontent.com/47010164/56873390-a2c26c00-69f7-11e9-9388-c8259d73acce.PNG)
 ![Captureq1 9](https://user-images.githubusercontent.com/47010164/56873393-a5bd5c80-69f7-11e9-879b-3ea6be858fde.PNG)
 ![Captureqq1 10](https://user-images.githubusercontent.com/47010164/56873395-abb33d80-69f7-11e9-9f33-899d9a64b17b.PNG)
