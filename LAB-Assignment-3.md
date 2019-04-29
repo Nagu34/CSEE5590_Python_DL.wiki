@@ -20,7 +20,7 @@ This lab Assignment includes Linear Regression,Logistic Regression using keras a
 
 The Datasets we have used:
 
-1)
+1) Mpg(Miles per gallon) 
 2) Heart Disease UCI
 3) 10 Monkey Species
 4) Movies Reviews
