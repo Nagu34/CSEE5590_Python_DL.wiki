@@ -130,7 +130,19 @@ c. Change three hyperparameter and report how the accuracy changes
 ![Captureq2 9](https://user-images.githubusercontent.com/47010164/56872642-190fa000-69f1-11e9-8f0b-07c6556ba892.PNG)
 ![Captureq2 10](https://user-images.githubusercontent.com/47010164/56872644-1b71fa00-69f1-11e9-95e3-a9cc984501a4.PNG)
 ![Captureq2 11](https://user-images.githubusercontent.com/47010164/56872646-1f058100-69f1-11e9-92d1-359f252d2d2b.PNG)
+> Visualizing the Graphs on Tensorboard
+***
+
 ![Captureq2 16](https://user-images.githubusercontent.com/47010164/56873226-7ce89780-69f6-11e9-95f8-79ad1370de8e.PNG)
 ![Captureq2 17](https://user-images.githubusercontent.com/47010164/56873227-7e19c480-69f6-11e9-8920-d0d8b1923b9b.PNG)
 ![Captureq2 12](https://user-images.githubusercontent.com/47010164/56872648-22007180-69f1-11e9-8080-e0b17ebce9fe.PNG)
 ![Captureq2 13](https://user-images.githubusercontent.com/47010164/56872649-2593f880-69f1-11e9-84bf-93bb7533296e.PNG)
+
+**Question-3**
+Implement the image classification with CNN model on anyone of the following datasets 
+
+https://www.kaggle.com/slothkong/10-monkey-species
+
+https://www.kaggle.com/prasunroy/natural-images
+
+Solution-3:
