@@ -86,5 +86,14 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Captureq3 18](https://user-images.githubusercontent.com/47010164/56872026-080f6080-69ea-11e9-91cf-cfda1288a49d.PNG)
 ![Captureq3 19](https://user-images.githubusercontent.com/47010164/56872028-0a71ba80-69ea-11e9-99d2-71abe6d7aa7c.PNG)
 ![Captureq3 20](https://user-images.githubusercontent.com/47010164/56872033-0e054180-69ea-11e9-812d-4b08b04959ba.PNG)
+![Captureq3 21](https://user-images.githubusercontent.com/47010164/56872061-a7345800-69ea-11e9-98bd-9a18bc38b2b8.PNG)
+![Captureq3 22](https://user-images.githubusercontent.com/47010164/56872066-aac7df00-69ea-11e9-877e-4e34121f0014.PNG)
+![Captureq3 23](https://user-images.githubusercontent.com/47010164/56872069-ad2a3900-69ea-11e9-8290-edfa7081f3c2.PNG)
+![Captureq3 24](https://user-images.githubusercontent.com/47010164/56872070-b0252980-69ea-11e9-85ad-1e535c8d508b.PNG)
+![Captureq3 25](https://user-images.githubusercontent.com/47010164/56872073-b3201a00-69ea-11e9-8341-72e6c70c64fb.PNG)
+![Captureq3 26](https://user-images.githubusercontent.com/47010164/56872075-b6b3a100-69ea-11e9-9e38-ba9dc1856918.PNG)
+![Captureq3 27](https://user-images.githubusercontent.com/47010164/56872085-ba472800-69ea-11e9-9ab2-58536ca3e8e7.PNG)
+![Captureq3 28](https://user-images.githubusercontent.com/47010164/56872092-c337f980-69ea-11e9-9522-b4ed01ec0421.PNG)
+
 
 
