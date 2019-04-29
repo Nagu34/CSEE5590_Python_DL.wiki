@@ -71,15 +71,7 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Capture3 8](https://user-images.githubusercontent.com/47010164/56871750-69820000-69e7-11e9-8cbb-52a15098ce44.PNG)
 ![q3 1](https://user-images.githubusercontent.com/47010164/56874938-0dc57000-6a03-11e9-8d93-3aadda0be15a.PNG)
 ![q3 2](https://user-images.githubusercontent.com/47010164/56874940-0e5e0680-6a03-11e9-9f35-b194ac5bbd59.PNG)
-> Running 1000 echos
-***
-![Capture3 9](https://user-images.githubusercontent.com/47010164/56871751-6be45a00-69e7-11e9-8f52-6536d000d8b6.PNG)
-![Capture3 10](https://user-images.githubusercontent.com/47010164/56871752-6dae1d80-69e7-11e9-83c2-adc8a8e4c243.PNG)
-![Captureq3 11](https://user-images.githubusercontent.com/47010164/56872015-f4fc9080-69e9-11e9-844d-7373337e38d1.PNG)
-![Captureq3 12](https://user-images.githubusercontent.com/47010164/56872017-f7f78100-69e9-11e9-8572-f1862eae91ca.PNG)
-![Captureq3 13](https://user-images.githubusercontent.com/47010164/56872018-f928ae00-69e9-11e9-8d7e-8bc1ec3b9046.PNG)
-![Captureq3 14](https://user-images.githubusercontent.com/47010164/56872020-fb8b0800-69e9-11e9-9c6b-375f647953c2.PNG)
-![Captureq3 15](https://user-images.githubusercontent.com/47010164/56872022-fcbc3500-69e9-11e9-849e-cf71905320a9.PNG)
+
 > Plotting the Data
 ***
 
