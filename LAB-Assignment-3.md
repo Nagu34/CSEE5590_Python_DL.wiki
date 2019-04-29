@@ -192,6 +192,15 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 **Solution 5:**
 
+![q5 1](https://user-images.githubusercontent.com/47010164/56874838-3f8a0700-6a02-11e9-8188-1239972a12ab.PNG)
+![q5 2](https://user-images.githubusercontent.com/47010164/56874840-40bb3400-6a02-11e9-8768-0d2af16ccdae.PNG)
+![q5 3](https://user-images.githubusercontent.com/47010164/56874842-41ec6100-6a02-11e9-9892-30f404d76459.PNG)
+![q5 4](https://user-images.githubusercontent.com/47010164/56874844-431d8e00-6a02-11e9-9f88-8e7e6aa4dfa6.PNG)
+![q5 5](https://user-images.githubusercontent.com/47010164/56874846-46b11500-6a02-11e9-9a89-4d8c35b2f2f1.PNG)
+![q5 6](https://user-images.githubusercontent.com/47010164/56874848-487ad880-6a02-11e9-836d-e0274c02a5c5.PNG)
+![q5 7](https://user-images.githubusercontent.com/47010164/56874849-49ac0580-6a02-11e9-9ab5-0ada874de8b8.PNG)
+![q5 8](https://user-images.githubusercontent.com/47010164/56874850-4b75c900-6a02-11e9-995c-3adf1e23f2ce.PNG)
+![q5 9](https://user-images.githubusercontent.com/47010164/56874852-4fa1e680-6a02-11e9-9508-887e139fc46d.PNG)
 
 6. Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based onyour results. Tune the hyperparameters to attain good accuracy and show the results.
 
