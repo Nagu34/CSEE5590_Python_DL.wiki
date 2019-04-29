@@ -77,10 +77,10 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Captureq3 12](https://user-images.githubusercontent.com/47010164/56872017-f7f78100-69e9-11e9-8572-f1862eae91ca.PNG)
 ![Captureq3 13](https://user-images.githubusercontent.com/47010164/56872018-f928ae00-69e9-11e9-8d7e-8bc1ec3b9046.PNG)
 ![Captureq3 14](https://user-images.githubusercontent.com/47010164/56872020-fb8b0800-69e9-11e9-9c6b-375f647953c2.PNG)
+![Captureq3 15](https://user-images.githubusercontent.com/47010164/56872022-fcbc3500-69e9-11e9-849e-cf71905320a9.PNG)
 > Plotting the Data
 ***
 
-![Captureq3 15](https://user-images.githubusercontent.com/47010164/56872022-fcbc3500-69e9-11e9-849e-cf71905320a9.PNG)
 ![Captureq3 16](https://user-images.githubusercontent.com/47010164/56872023-ffb72580-69e9-11e9-8d0b-9704ed1ffda1.PNG)
 ![Capture3 17](https://user-images.githubusercontent.com/47010164/56872024-05147000-69ea-11e9-8fd3-ad03b37ba68a.PNG)
 ![Captureq3 18](https://user-images.githubusercontent.com/47010164/56872026-080f6080-69ea-11e9-91cf-cfda1288a49d.PNG)
