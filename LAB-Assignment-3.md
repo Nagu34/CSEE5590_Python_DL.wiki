@@ -132,8 +132,3 @@ c. Change three hyperparameter and report how the accuracy changes
 ![Captureq2 11](https://user-images.githubusercontent.com/47010164/56872646-1f058100-69f1-11e9-92d1-359f252d2d2b.PNG)
 ![Captureq2 12](https://user-images.githubusercontent.com/47010164/56872648-22007180-69f1-11e9-8080-e0b17ebce9fe.PNG)
 ![Captureq2 13](https://user-images.githubusercontent.com/47010164/56872649-2593f880-69f1-11e9-84bf-93bb7533296e.PNG)
-![Captureq2 14](https://user-images.githubusercontent.com/47010164/56872652-27f65280-69f1-11e9-9fb6-7ee4452e7b4d.PNG)
-![Captureq2 15](https://user-images.githubusercontent.com/47010164/56872654-2a58ac80-69f1-11e9-9a26-1d4102165d34.PNG)
-
-
-
