@@ -107,7 +107,24 @@ b. Show the Loss on TensorBoard
 c. Change three hyperparameter and report how the accuracy changes
 
 **Solution-2**
+>  Importing the required libraries
+***
 
+![Captureq2 1](https://user-images.githubusercontent.com/47010164/56872630-05643980-69f1-11e9-8c60-8a5e359edc05.PNG)
+![Captureq2 2](https://user-images.githubusercontent.com/47010164/56872631-06956680-69f1-11e9-8a7b-c05dd59e79d6.PNG)
+![Captureq2 3](https://user-images.githubusercontent.com/47010164/56872632-09905700-69f1-11e9-8602-1b76b283f662.PNG)
+![Captureq2 4](https://user-images.githubusercontent.com/47010164/56872633-0c8b4780-69f1-11e9-8684-6b1e85d8c7d9.PNG)
+![Captureq2 5](https://user-images.githubusercontent.com/47010164/56872635-0e550b00-69f1-11e9-9027-3bb54f926fdb.PNG)
+![Captureq2 6](https://user-images.githubusercontent.com/47010164/56872637-101ece80-69f1-11e9-8ed0-014cc71fa21d.PNG)
+![Captureq2 7](https://user-images.githubusercontent.com/47010164/56872639-1319bf00-69f1-11e9-9e85-98750d3c754b.PNG)
+![Captureq2 8](https://user-images.githubusercontent.com/47010164/56872640-1614af80-69f1-11e9-8bd8-86ffde3c264e.PNG)
+![Captureq2 9](https://user-images.githubusercontent.com/47010164/56872642-190fa000-69f1-11e9-8f0b-07c6556ba892.PNG)
+![Captureq2 10](https://user-images.githubusercontent.com/47010164/56872644-1b71fa00-69f1-11e9-95e3-a9cc984501a4.PNG)
+![Captureq2 11](https://user-images.githubusercontent.com/47010164/56872646-1f058100-69f1-11e9-92d1-359f252d2d2b.PNG)
+![Captureq2 12](https://user-images.githubusercontent.com/47010164/56872648-22007180-69f1-11e9-8080-e0b17ebce9fe.PNG)
+![Captureq2 13](https://user-images.githubusercontent.com/47010164/56872649-2593f880-69f1-11e9-84bf-93bb7533296e.PNG)
+![Captureq2 14](https://user-images.githubusercontent.com/47010164/56872652-27f65280-69f1-11e9-9fb6-7ee4452e7b4d.PNG)
+![Captureq2 15](https://user-images.githubusercontent.com/47010164/56872654-2a58ac80-69f1-11e9-9a26-1d4102165d34.PNG)
 
 
 
