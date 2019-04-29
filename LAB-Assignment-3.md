@@ -146,3 +146,24 @@ https://www.kaggle.com/slothkong/10-monkey-species
 https://www.kaggle.com/prasunroy/natural-images
 
 Solution-3:
+
+![Captureq1 1](https://user-images.githubusercontent.com/47010164/56873367-8f170580-69f7-11e9-9e71-cc8e3988a9b9.PNG)
+![Captureq1 2](https://user-images.githubusercontent.com/47010164/56873371-90483280-69f7-11e9-9d09-da55a9e24ac3.PNG)
+![Captureq1 3](https://user-images.githubusercontent.com/47010164/56873372-92aa8c80-69f7-11e9-9585-d601523e08ff.PNG)
+![Captureq1 4](https://user-images.githubusercontent.com/47010164/56873373-950ce680-69f7-11e9-8539-33cd4391d57a.PNG)
+![Captureq1 5](https://user-images.githubusercontent.com/47010164/56873376-96d6aa00-69f7-11e9-87b0-8b40e3497281.PNG)
+![Captureq1 6](https://user-images.githubusercontent.com/47010164/56873380-99d19a80-69f7-11e9-9db3-7998b4d87838.PNG)
+![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873387-9fc77b80-69f7-11e9-9352-35fcf860daca.PNG)
+![Captureq1 8](https://user-images.githubusercontent.com/47010164/56873390-a2c26c00-69f7-11e9-9388-c8259d73acce.PNG)
+![Captureq1 9](https://user-images.githubusercontent.com/47010164/56873393-a5bd5c80-69f7-11e9-879b-3ea6be858fde.PNG)
+![Captureqq1 10](https://user-images.githubusercontent.com/47010164/56873395-abb33d80-69f7-11e9-9f33-899d9a64b17b.PNG)
+![Captureq1 1](https://user-images.githubusercontent.com/47010164/56873403-cab1cf80-69f7-11e9-8d42-26f913cfb5c3.PNG)
+![Captureq1 2](https://user-images.githubusercontent.com/47010164/56873408-cf768380-69f7-11e9-9d9b-abf4fce3b16d.PNG)
+![Captureq1 3](https://user-images.githubusercontent.com/47010164/56873414-d69d9180-69f7-11e9-96f4-c1d3e22ad85e.PNG)
+![Captureq1 4](https://user-images.githubusercontent.com/47010164/56873421-db624580-69f7-11e9-975a-10b906f91066.PNG)
+![Captureq1 5](https://user-images.githubusercontent.com/47010164/56873425-e026f980-69f7-11e9-9e8f-28adab3d4756.PNG)
+![Captureq1 6](https://user-images.githubusercontent.com/47010164/56873430-e74e0780-69f7-11e9-92ea-9a9965a68106.PNG)
+![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873431-ed43e880-69f7-11e9-831f-57afe27f6f87.PNG)
+![Captureq1 8](https://user-images.githubusercontent.com/47010164/56873435-f0d76f80-69f7-11e9-8950-8f06ef4af7b0.PNG)
+![Captureq1 9](https://user-images.githubusercontent.com/47010164/56873439-f46af680-69f7-11e9-836d-bd33143be170.PNG)
+
