@@ -96,10 +96,18 @@ b. Plot the loss and then change the below parameter and report your view how th
 ![Captureq3 28](https://user-images.githubusercontent.com/47010164/56872092-c337f980-69ea-11e9-9522-b4ed01ec0421.PNG)
 
 **Question-2**
-Implement *Logistic Regressionon following dataset https://www.kaggle.com/ronitf/heart-disease-uci.
+Implement *Logistic Regression on following dataset
+
+ https://www.kaggle.com/ronitf/heart-disease-uci.
 
 a. Normalize the data before feeding it to the model
 
-b. Show the Loss on TensorBoardc. Change three hyperparameter and report how the accuracy changes
+b. Show the Loss on TensorBoard
+
+c. Change three hyperparameter and report how the accuracy changes
+
+**Solution-2**
+
+
 
 
