@@ -153,8 +153,15 @@ Solution-3:
 ![Captureq1 4](https://user-images.githubusercontent.com/47010164/56873373-950ce680-69f7-11e9-8539-33cd4391d57a.PNG)
 ![Captureq1 5](https://user-images.githubusercontent.com/47010164/56873376-96d6aa00-69f7-11e9-87b0-8b40e3497281.PNG)
 ![Captureq1 6](https://user-images.githubusercontent.com/47010164/56873380-99d19a80-69f7-11e9-9db3-7998b4d87838.PNG)
+![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873847-f1bdd080-69fa-11e9-9dac-fb3977018b9c.PNG)
+
 ![Captureq1 7](https://user-images.githubusercontent.com/47010164/56873387-9fc77b80-69f7-11e9-9352-35fcf860daca.PNG)
 ![Captureq1 8](https://user-images.githubusercontent.com/47010164/56873390-a2c26c00-69f7-11e9-9388-c8259d73acce.PNG)
 ![Captureq1 9](https://user-images.githubusercontent.com/47010164/56873393-a5bd5c80-69f7-11e9-879b-3ea6be858fde.PNG)
 ![Captureqq1 10](https://user-images.githubusercontent.com/47010164/56873395-abb33d80-69f7-11e9-9f33-899d9a64b17b.PNG)
+![captureq1 11](https://user-images.githubusercontent.com/47010164/56873571-d2be3f00-69f8-11e9-8502-efa07cb02f9e.PNG)
+![Captureq1 12](https://user-images.githubusercontent.com/47010164/56873576-d5b92f80-69f8-11e9-84d2-9f76485061da.PNG)
+![Captureq1 13](https://user-images.githubusercontent.com/47010164/56873578-d782f300-69f8-11e9-838a-8c3a52426a37.PNG)
+![Captureq1 14](https://user-images.githubusercontent.com/47010164/56873579-d9e54d00-69f8-11e9-9db5-fb5aa5fc6b14.PNG)
+
 
